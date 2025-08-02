@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leadset - Cold Calling & Skip Tracing</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    body {
+      background-color: #111;
+      color: white;
+    }
+    .navbar, .btn-outline-dark {
+      background-color: #000 !important;
+      color: white !important;
+    }
+    .btn-outline-dark {
+      border-color: #fff;
+    }
+    .btn-outline-dark:hover {
+      color: gold !important;
+    }
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                  url('https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+    }
+    .card {
+      background-color: #222;
+      color: white;
+    }
+    .card:hover {
+      transform: scale(1.03);
+      transition: 0.3s ease;
+    }
+    section {
+      scroll-margin-top: 80px;
+    }
+    .rating {
+      color: gold;
+    }
+    .bg-light {
+      background-color: #1a1a1a !important;
+    }
+    .text-dark {
+      color: #ddd !important;
+    }
+    .testimonial-card {
+      background-color: #1e1e1e;
+      padding: 2rem;
+      border-radius: 1rem;
+      box-shadow: 0 0 20px rgba(255,255,255,0.1);
+      text-align: left;
+    }
+    .testimonial-card img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-right: 15px;
+    }
+    .testimonial-header {
+      display: flex;
+      align-items: center;
+    }
+    .testimonial-card .name {
+      font-weight: bold;
+      margin-bottom: 0;
+    }
+    .testimonial-card .role {
+      font-size: 0.9rem;
+      color: #bbb;
+    }
+    .pricing-highlight {
+      background-color: #141f2b;
+      border-radius: 1rem;
+      border: 2px solid #d4af37;
+    }
+    .pricing-label {
+      background-color: #c8a45a;
+      color: black;
+      padding: 0.25rem 1rem;
+      font-weight: bold;
+      font-size: 0.8rem;
+      border-radius: 999px;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#"><i class="fas fa-phone-alt me-2"></i>Leadset</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="home" class="hero">
+    <div class="container">
+      <h1 class="display-4">Professional Cold Calling & Skip Tracing</h1>
+      <p class="lead">We deliver high-converting leads for your business</p>
+    </div>
+  </header>
+
+  <section id="pricing" class="py-5">
+    <div class="container text-center">
+      <h2 class="mb-4">Our Services</h2>
+      <div class="btn-group mb-4" role="group">
+        <button class="btn btn-outline-dark" onclick="showService('cold')">Cold Calling</button>
+        <button class="btn btn-outline-dark" onclick="showService('skip')">Skip Tracing</button>
+      </div>
+      <div id="cold-calling" class="row justify-content-center g-4">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Basic</h5>
+              <h3>$1000/Month</h3>
+              <p>1 Caller</p>
+              <ul class="list-unstyled">
+                <li>✔ Full time Professional Cold Caller</li>
+                <li>✔ Quality Control Manager</li>
+                <li>✔ Client Success Manager (Weekly Meeting)</li>
+                <li>✔ Readymode Dialer Incl.</li>
+                <li>✔ Free CRM</li>
+                <li>✔ Data Manager</li>
+                <li>✔ Acquisition Manager ($6/hr)</li>
+              </ul>
+              <a href="#" class="btn btn-dark mt-3">Get Started Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 pricing-highlight">
+            <div class="card-body">
+              <div class="pricing-label">Popular</div>
+              <h5 class="card-title">Pro</h5>
+              <h3>$1900/Month</h3>
+              <p>2 Callers</p>
+              <ul class="list-unstyled">
+                <li>✔ 2 Full time Professional Cold Callers</li>
+                <li>✔ Quality Control Manager</li>
+                <li>✔ Client Success Manager (Weekly Meeting)</li>
+                <li>✔ Readymode Dialer Incl.</li>
+                <li>✔ Free CRM</li>
+                <li>✔ Data Manager</li>
+                <li>✔ Acquisition Manager ($6/hr)</li>
+              </ul>
+              <a href="#" class="btn btn-warning text-dark mt-3">Get Started Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <div class="pricing-label">Best Value</div>
+              <h5 class="card-title">Enterprise</h5>
+              <h3>$2500/Month</h3>
+              <p>3 Callers</p>
+              <ul class="list-unstyled">
+                <li>✔ 3 Full time Professional Cold Callers</li>
+                <li>✔ Quality Control Manager</li>
+                <li>✔ Client Success Manager (Weekly Meeting)</li>
+                <li>✔ Readymode Dialer Incl.</li>
+                <li>✔ Free CRM</li>
+                <li>✔ Data Manager</li>
+                <li>✔ Acquisition Manager ($6/hr)</li>
+              </ul>
+              <a href="#" class="btn btn-dark mt-3">Get Started Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="skip-tracing" class="d-none">
+        <div class="card mx-auto mt-4" style="max-width: 400px;">
+ <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Basic</h5>
+              <h3>$1000/Month</h3>
+              <p>1 Caller</p>
+              <ul class="list-unstyled">
+                <li>✔ Full time Professional Cold Caller</li>
+                <li>✔ Quality Control Manager</li>
+                <li>✔ Client Success Manager (Weekly Meeting)</li>
+                <li>✔ Readymode Dialer Incl.</li>
+                <li>✔ Free CRM</li>
+                <li>✔ Data Manager</li>
+                <li>✔ Acquisition Manager ($6/hr)</li>
+              </ul>
+              <a href="#" class="btn btn-dark mt-3">Get Started Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="about" class="py-5 bg-dark">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be" class="img-fluid rounded" alt="About us image">
+        </div>
+        <div class="col-md-6">
+          <h2>About Us</h2>
+          <p>We are a passionate team of lead generation experts helping businesses grow through cold calling and skip tracing. Whether you're a real estate investor or a roofing contractor, we help you find and reach high-quality leads efficiently and affordably.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="py-5">
+    <div class="container text-center">
+      <h2 class="mb-4">Testimonials</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <img src="https://randomuser.me/api/portraits/men/1.jpg" alt="Client 1">
+              <div>
+                <p class="testimonial-name">John Smith</p>
+                <p class="testimonial-role">Real Estate Investor</p>
+              </div>
+            </div>
+            <p>"Leadset helped me double my appointment rate in just 2 weeks. Highly professional team!"</p>
+            <div class="rating">⭐⭐⭐⭐⭐</div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <img src="https://randomuser.me/api/portraits/women/2.jpg" alt="Client 2">
+              <div>
+                <p class="testimonial-name">Samantha Lee</p>
+                <p class="testimonial-role">Roofing Consultant</p>
+              </div>
+            </div>
+            <p>"The cold calling service saved us countless hours. We just handle the deals now!"</p>
+            <div class="rating">⭐⭐⭐⭐</div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <img src="https://randomuser.me/api/portraits/men/3.jpg" alt="Client 3">
+              <div>
+                <p class="testimonial-name">Michael Adams</p>
+                <p class="testimonial-role">Wholesaler</p>
+              </div>
+            </div>
+            <p>"Great tracing accuracy and support. The insights we get are invaluable."</p>
+            <div class="rating">⭐⭐⭐⭐⭐</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-5 bg-dark">
+    <div class="container text-center">
+      <h2 class="mb-4">Contact Us</h2>
+      <p>Email: info@leadset.com | Phone: (123) 456-7890</p>
+      <div class="mt-3">
+        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-2x"></i></a>
+        <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-2x"></i></a>
+        <a href="#" class="text-white"><i class="fab fa-linkedin fa-2x"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    function showService(service) {
+      document.getElementById('cold-calling').classList.toggle('d-none', service !== 'cold');
+      document.getElementById('skip-tracing').classList.toggle('d-none', service !== 'skip');
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
